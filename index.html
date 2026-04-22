@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basic 4 Player Ludo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <p class="eyebrow">HTML + CSS + JavaScript</p>
+      <h1>Basic 4 Player Ludo</h1>
+      <p class="intro">
+        Roll the dice, bring tokens out with a <strong>6</strong>, move around the board,
+        capture opponents on non-safe cells, and get all four tokens home to win.
+      </p>
+
+      <div class="turn-card" id="turnCard">
+        <span class="turn-label">Current turn</span>
+        <strong id="currentPlayerName">Red</strong>
+      </div>
+
+      <div class="dice-card">
+        <div class="dice-display" id="diceDisplay">-</div>
+        <button id="rollButton" class="primary-btn">Roll Dice</button>
+        <button id="resetButton" class="ghost-btn">New Game</button>
+      </div>
+
+      <div class="players" id="playersPanel"></div>
+
+      <div class="message-box" id="messageBox">
+        Red starts. Roll the dice to begin.
+      </div>
+
+      <div class="rules">
+        <h2>Quick Rules</h2>
+        <ul>
+          <li>Each player has 4 tokens.</li>
+          <li>You need a <strong>6</strong> to move a token out from base.</li>
+          <li>Roll exactly to reach the final home cell.</li>
+          <li>Landing on an opponent sends that token back to base unless the square is safe.</li>
+          <li>Rolling a <strong>6</strong> gives an extra turn.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="board-wrap">
+      <div class="board" id="board"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
